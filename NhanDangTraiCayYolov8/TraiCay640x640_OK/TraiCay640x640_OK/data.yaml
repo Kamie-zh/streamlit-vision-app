@@ -1,0 +1,5 @@
+train: /content/TraiCay640x640_OK/TraiCay640x640_OK/train/images
+val: /content/TraiCay640x640_OK/TraiCay640x640_OK/valid/images
+
+nc: 5
+names: ['sau_rieng', 'tao', 'thanh_long', 'cam', 'xoai']
